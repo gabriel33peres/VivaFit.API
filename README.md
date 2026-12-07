@@ -153,6 +153,3 @@ Os métodos GET retornam dados projetados para evitar serializar diretamente os 
 - Não versione tokens, senhas, arquivos `.user`, `bin/` ou `obj/`.
 - O projeto não retorna `SenhaHash` nos endpoints.
 
-## Limitações desta entrega
-
-Este repositório contém o projeto **VivaFit.API**. O frontend VivaFit.Web não estava incluído no ZIP recebido e, portanto, não foi alterado nesta organização.
