@@ -1,0 +1,33 @@
+@baseUrl = https://localhost:7004
+@token = COLE_SEU_TOKEN_AQUI
+
+### Registrar usuário (execute uma única vez por e-mail)
+POST {{baseUrl}}/api/Auth/registrar
+Content-Type: application/json
+
+{
+  "nome": "Administrador VivaFit",
+  "email": "admin@vivafit.local",
+  "senha": "VivaFit@2026"
+}
+
+### Login
+POST {{baseUrl}}/api/Auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@vivafit.local",
+  "senha": "VivaFit@2026"
+}
+
+### Listar alunos (substitua @token pelo JWT retornado no login)
+GET {{baseUrl}}/api/Alunos
+Authorization: Bearer {{token}}
+
+### Listar planos
+GET {{baseUrl}}/api/Planos
+Authorization: Bearer {{token}}
+
+### Listar matrículas
+GET {{baseUrl}}/api/Matriculas
+Authorization: Bearer {{token}}

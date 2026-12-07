@@ -1,0 +1,23 @@
+# Build
+bin/
+obj/
+.vs/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+
+# IDE
+*.user
+*.suo
+*.cache
+.vscode/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+appsettings.Development.json
